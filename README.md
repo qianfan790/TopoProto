@@ -1,5 +1,5 @@
 # TopoProto
 
-**TopoProto: A Topology-Calibrated Dual-Prototype Prompt-Tuning Framework for Few-Shot Graph Anomaly Detection**
+This repository accompanies the paper *TopoProto: A Topology-Calibrated Dual-Prototype Prompt-Tuning Framework for Few-Shot Graph Anomaly Detection*.
 
-TopoProto detects anomalous nodes in a graph using a small set of labeled anomalies. It uses the local graph context of each labeled anomaly to calibrate the anomaly prototype without requiring additional labels.
+With only a few labeled anomalies, the estimated anomaly prototype can shift depending on which nodes are labeled. TopoProto uses the local graph context of each labeled anomaly to calibrate this prototype in the branch that captures local differences, then scores nodes by comparing them with the normal and anomaly prototypes.
